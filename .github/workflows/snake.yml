@@ -28,7 +28,9 @@ jobs:
           node-version: 22
 
       - name: Build 3D arcade snake
-        run: node .github/scripts/snake3d.mjs dist/github-contribution-grid-snake-dark.svg dist/snake3d.svg
+        run: |
+          sudo chown -R "$USER" dist
+          node .github/scripts/snake3d.mjs dist/github-contribution-grid-snake-dark.svg dist/snake3d.svg
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           PROFILE_USER: ${{ github.repository_owner }}
