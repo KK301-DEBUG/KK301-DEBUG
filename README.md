@@ -1,40 +1,92 @@
-Hey, My self krishankant{K.K}
-# 💫 About Me:
-As a Data Scientist intern at SkillCraft Technology and an undergraduate at IIT Madras, I thrive at the intersection of data science, cloud computing, and astrophysics. I am passionate about leveraging Python, AWS, and advanced analytics to solve complex problems in technology and space science.<br><br>With hands-on experience in data analysis, exploratory data analysis, and coding (Python, C++, PHP), I have developed a strong foundation in both technical and analytical skills. My certifications—including AWS Academy Graduate and HackerRank Python—demonstrate my commitment to continuous learning and professional growth.<br><br>Beyond my technical pursuits, I am deeply interested in astronomy and AI research, and actively contribute to social causes such as organ and eye donation awareness. I am eager to collaborate on innovative projects and connect with professionals who share my enthusiasm for data-driven discovery and societal impact.
+<!-- Header -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Krishankant%20Jha&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Cloud%20%E2%80%A2%20Backend%20%E2%80%A2%20AI&descAlignY=58&descSize=18" />
+</p>
 
+<p align="center">
+  <a href="https://github.com/KK301-DEBUG">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there%2C+I'm+K.K+%F0%9F%91%8B;IIT+Madras+Undergraduate;Data+Science+Intern+%40+SkillCraft+Technology;Building+backends+that+scale+%E2%9A%A1;Exploring+AI+%26+Astrophysics+%F0%9F%9A%80" alt="Typing SVG" />
+  </a>
+</p>
 
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/thek.krisshhh) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krishankant-jha-kk00001/) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Adobe Photoshop](https://img.shields.io/badge/adobe%20photoshop-%2331A8FF.svg?style=for-the-badge&logo=adobe%20photoshop&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=KK301-DEBUG&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=KK301-DEBUG&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=KK301-DEBUG&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
-
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=KK301-DEBUG&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">
+  <a href="https://www.linkedin.com/in/krishankant-jha-kk00001/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/thek.krisshhh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <img src="https://komarev.com/ghpvc/?username=KK301-DEBUG&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
+</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=KK301-DEBUG&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->## Hi there 👋
+### 🧠 About Me
 
-<!--
-**KK301-DEBUG/KK301-DEBUG** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+```js
+const kk = {
+  name:      "Krishankant Jha",
+  education: "IIT Madras",
+  role:      "Data Science Intern @ SkillCraft Technology",
+  focus:     ["Data Science", "Cloud (AWS)", "Backend Engineering", "AI Research"],
+  certified: ["AWS Academy Graduate", "HackerRank Python"],
+  outside:   ["Astronomy 🔭", "Organ & Eye Donation Awareness ❤️"],
+  motto:     "Turn data into decisions.",
+};
+```
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### ⚡ Tech Arsenal
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts,php,html,css&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb,mysql,postgres&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=aws,docker,linux,git,github,vscode,postman&theme=dark" /><br/>
+  <img src="https://skillicons.dev/icons?i=sklearn,tensorflow,pytorch,ps&theme=dark" />
+</p>
+
+---
+
+### 🚀 Featured Builds
+
+<p align="center">
+  <a href="https://github.com/KK301-DEBUG/Technika-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KK301-DEBUG&repo=Technika-backend&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/KK301-DEBUG/airpulse-frontend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KK301-DEBUG&repo=airpulse-frontend&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/KK301-DEBUG/iGOT-backend"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KK301-DEBUG&repo=iGOT-backend&theme=tokyonight&hide_border=true" /></a>
+  <a href="https://github.com/KK301-DEBUG/mentorconnect"><img src="https://github-readme-stats.vercel.app/api/pin/?username=KK301-DEBUG&repo=mentorconnect&theme=tokyonight&hide_border=true" /></a>
+</p>
+
+---
+
+### 📊 GitHub Analytics
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=KK301-DEBUG&show_icons=true&theme=tokyonight&hide_border=true&include_all_commits=true&count_private=true&rank_icon=github" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KK301-DEBUG&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=KK301-DEBUG&theme=tokyonight&hide_border=true" />
+</p>
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=KK301-DEBUG&theme=tokyo-night&hide_border=true&area=true" width="100%" />
+</p>
+
+### 🏆 Trophies
+
+<p align="center">
+  <img src="https://github-profile-trophy.vercel.app/?username=KK301-DEBUG&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=7" />
+</p>
+
+---
+
+### 🐍 Contribution Snake
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/output/github-contribution-grid-snake.svg" />
+  </picture>
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+</p>
