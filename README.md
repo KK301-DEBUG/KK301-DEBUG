@@ -52,7 +52,7 @@
 ```js
 const kk = {
   name:      "Krishankant Jha",
-  education: "IIT Madras",
+  education: "IIT Madras","BIT MESRA"
   role:      "Data Science Intern @ SkillCraft Technology",
   focus:     ["Data Science", "Cloud (AWS)", "Backend Engineering", "AI Research"],
   certified: ["AWS Academy Graduate", "HackerRank Python"],
