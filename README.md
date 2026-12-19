@@ -1,18 +1,42 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=220&section=header&text=Krishankant%20Jha&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Data%20Science%20%E2%80%A2%20Cloud%20%E2%80%A2%20Backend%20%E2%80%A2%20AI&descAlignY=58&descSize=18" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=timeGradient&height=300&section=header&text=KRISHANKANT%20JHA&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Data%20Science%20%E2%80%A2%20Cloud%20%E2%80%A2%20Backend%20%E2%80%A2%20AI&descAlignY=62&descSize=20&stroke=a78bfa&strokeWidth=2" />
+</p>
+
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=32&duration=2500&pause=600&color=00F7FF&center=true&vCenter=true&width=800&height=60&lines=%E2%9A%A1+WELCOME+TO+MY+UNIVERSE+%E2%9A%A1" alt="Welcome" />
 </p>
 
 <p align="center">
   <a href="https://github.com/KK301-DEBUG">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there%2C+I'm+K.K+%F0%9F%91%8B;IIT+Madras+Undergraduate;Data+Science+Intern+%40+SkillCraft+Technology;Building+backends+that+scale+%E2%9A%A1;Exploring+AI+%26+Astrophysics+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hey+there%2C+I'm+K.K+%F0%9F%91%8B;IIT+Madras+Undergraduate+%F0%9F%8E%93;Data+Science+Intern+%40+SkillCraft+Technology;Building+backends+that+scale+%E2%9A%A1;AWS+Certified+Cloud+Explorer+%E2%98%81%EF%B8%8F;Exploring+AI+%26+Astrophysics+%F0%9F%9A%80;Turning+data+into+decisions+%F0%9F%93%8A" alt="Typing SVG" />
   </a>
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="55" />&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="55" />&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="55" />&nbsp;&nbsp;
+  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="55" />
+</p>
+
+<p align="center">
+  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="520" />
 </p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/krishankant-jha-kk00001/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="https://instagram.com/thek.krisshhh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <img src="https://komarev.com/ghpvc/?username=KK301-DEBUG&style=for-the-badge&color=7c3aed&label=PROFILE+VIEWS" />
+  <a href="https://github.com/KK301-DEBUG?tab=followers"><img src="https://img.shields.io/github/followers/KK301-DEBUG?style=for-the-badge&logo=github&label=Followers&color=7c3aed" /></a>
+  <a href="https://github.com/KK301-DEBUG?tab=repositories"><img src="https://img.shields.io/github/stars/KK301-DEBUG?style=for-the-badge&logo=github&label=Stars&color=f59e0b" /></a>
+  <img src="https://komarev.com/ghpvc/?username=KK301-DEBUG&style=for-the-badge&color=00b4d8&label=PROFILE+VIEWS" />
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/%F0%9F%8E%93_IIT_Madras-8B0000?style=flat-square" />
+  <img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F_AWS_Academy_Graduate-FF9900?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%90%8D_HackerRank_Python-2EC866?style=flat-square" />
+  <img src="https://img.shields.io/badge/%F0%9F%A4%9D_Open_to_Collaborate-00C853?style=flat-square" />
 </p>
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
