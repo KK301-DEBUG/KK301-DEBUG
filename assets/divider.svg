@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24">
+  <defs>
+    <linearGradient id="base" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff1e1e" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#8b0000"/>
+      <stop offset="1" stop-color="#ff1e1e" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="pulse" x1="0" x2="1">
+      <stop offset="0" stop-color="#ff1e1e" stop-opacity="0"/>
+      <stop offset=".5" stop-color="#ff4d4d"/>
+      <stop offset="1" stop-color="#ff1e1e" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="glow" x="-20%" y="-300%" width="140%" height="700%">
+      <feGaussianBlur stdDeviation="3"/>
+      <feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <rect x="0" y="11" width="900" height="2" fill="url(#base)"/>
+  <rect y="10" width="220" height="4" rx="2" fill="url(#pulse)" filter="url(#glow)">
+    <animate attributeName="x" values="-220;900" dur="3s" repeatCount="indefinite"/>
+  </rect>
+  <g fill="#ff1e1e" filter="url(#glow)">
+    <rect x="444" y="6" width="12" height="12" transform="rotate(45 450 12)">
+      <animate attributeName="opacity" values="1;.35;1" dur="1.6s" repeatCount="indefinite"/>
+    </rect>
+  </g>
+</svg>

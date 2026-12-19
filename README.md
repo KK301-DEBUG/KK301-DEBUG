@@ -1,81 +1,60 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=timeGradient&height=300&section=header&text=KRISHANKANT%20JHA&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Data%20Science%20%E2%80%A2%20Cloud%20%E2%80%A2%20Backend%20%E2%80%A2%20AI&descAlignY=62&descSize=20&stroke=a78bfa&strokeWidth=2" />
+  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:8b0000,100:000000&height=300&section=header&text=KRISHANKANT%20JHA&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Data%20Science%20%E2%80%A2%20Cloud%20%E2%80%A2%20Backend%20%E2%80%A2%20AI&descAlignY=62&descSize=20&stroke=ff1e1e&strokeWidth=2" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=32&duration=2500&pause=600&color=00F7FF&center=true&vCenter=true&width=800&height=60&lines=Software+Developer+%7C+Data+Science+%7C+Cloud" alt="Title" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=30&duration=2500&pause=600&color=FF1E1E&center=true&vCenter=true&width=800&height=60&lines=Software+Developer+%7C+Data+Science+%7C+Cloud" alt="Title" />
 </p>
 
 <p align="center">
   <a href="https://github.com/KK301-DEBUG">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Krishankant+Jha;Undergraduate+at+IIT+Madras;Data+Science+Intern+%40+SkillCraft+Technology;Backend+development+with+TypeScript+%26+Python;AWS+Academy+Graduate;Interested+in+AI+%26+Astrophysics" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Krishankant+Jha;Student+at+IIT+Madras+%26+BIT+Mesra;Data+Science+Intern+%40+SkillCraft+Technology;Backend+development+with+TypeScript+%26+Python;AWS+Academy+Graduate;Interested+in+AI+%26+Astrophysics" alt="Typing SVG" />
   </a>
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="55" />&nbsp;&nbsp;
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="55" />&nbsp;&nbsp;
-  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="55" />&nbsp;&nbsp;
-  <img src="https://user-images.githubusercontent.com/74038190/212257468-1e9a91f1-b626-4baa-b15d-5c385dfa7ed2.gif" width="55" />
+  <a href="https://www.linkedin.com/in/krishankant-jha-kk00001/"><img src="https://img.shields.io/badge/LinkedIn-8B0000?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
+  <a href="https://instagram.com/thek.krisshhh"><img src="https://img.shields.io/badge/Instagram-8B0000?style=for-the-badge&logo=instagram&logoColor=white" /></a>
+  <a href="https://github.com/KK301-DEBUG?tab=followers"><img src="https://img.shields.io/github/followers/KK301-DEBUG?style=for-the-badge&logo=github&label=Followers&labelColor=0D0000&color=8B0000" /></a>
+  <a href="https://github.com/KK301-DEBUG?tab=repositories"><img src="https://img.shields.io/github/stars/KK301-DEBUG?style=for-the-badge&logo=github&label=Stars&labelColor=0D0000&color=8B0000" /></a>
+  <img src="https://komarev.com/ghpvc/?username=KK301-DEBUG&style=for-the-badge&color=8b0000&label=PROFILE+VIEWS" />
 </p>
 
 <p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212749447-bfb7e725-6987-49d9-ae85-2015e3e7cc41.gif" width="520" />
-</p>
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/krishankant-jha-kk00001/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-  <a href="https://instagram.com/thek.krisshhh"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" /></a>
-  <a href="https://github.com/KK301-DEBUG?tab=followers"><img src="https://img.shields.io/github/followers/KK301-DEBUG?style=for-the-badge&logo=github&label=Followers&color=7c3aed" /></a>
-  <a href="https://github.com/KK301-DEBUG?tab=repositories"><img src="https://img.shields.io/github/stars/KK301-DEBUG?style=for-the-badge&logo=github&label=Stars&color=f59e0b" /></a>
-  <img src="https://komarev.com/ghpvc/?username=KK301-DEBUG&style=for-the-badge&color=00b4d8&label=PROFILE+VIEWS" />
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/%F0%9F%8E%93_IIT_Madras-8B0000?style=flat-square" />
-  <img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F_AWS_Academy_Graduate-FF9900?style=flat-square" />
-  <img src="https://img.shields.io/badge/%F0%9F%90%8D_HackerRank_Python-2EC866?style=flat-square" />
-  <img src="https://img.shields.io/badge/%F0%9F%A4%9D_Open_to_Collaborate-00C853?style=flat-square" />
+  <img src="https://img.shields.io/badge/IIT_Madras-0D0000?style=flat-square&labelColor=8B0000&label=%F0%9F%8E%93" />
+  <img src="https://img.shields.io/badge/BIT_Mesra-0D0000?style=flat-square&labelColor=8B0000&label=%F0%9F%8E%93" />
+  <img src="https://img.shields.io/badge/AWS_Academy_Graduate-0D0000?style=flat-square&labelColor=8B0000&label=%E2%98%81%EF%B8%8F" />
+  <img src="https://img.shields.io/badge/HackerRank_Python-0D0000?style=flat-square&labelColor=8B0000&label=%F0%9F%90%8D" />
+  <img src="https://img.shields.io/badge/Open_to_Collaborate-0D0000?style=flat-square&labelColor=8B0000&label=%F0%9F%A4%9D" />
 </p>
 
 <p align="center">
   <img src="./assets/hero3d.svg" width="100%" alt="Banner" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-### 🧠 About Me
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=ABOUT%20ME&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
 
-<img align="right" width="320" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" />
+<img align="right" width="400" src="./assets/terminal.svg" alt="Terminal" />
 
-```js
-const kk = {
-  name:      "Krishankant Jha",
-  education: "IIT Madras","BIT MESRA"
-  role:      "Data Science Intern @ SkillCraft Technology",
-  focus:     ["Data Science", "Cloud (AWS)", "Backend Engineering", "AI Research"],
-  certified: ["AWS Academy Graduate", "HackerRank Python"],
-  outside:   ["Astronomy 🔭", "Organ & Eye Donation Awareness ❤️"],
-  motto:     "Turn data into decisions.",
-};
-```
+I'm a student at **IIT Madras** and **BIT Mesra**, currently working as a **Data Science Intern at SkillCraft Technology**.
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+- 📊 Data analysis, EDA and machine learning with Python
+- ☁️ Cloud computing on AWS (AWS Academy Graduate)
+- ⚙️ Backend development with TypeScript, Fastify and Node.js
+- 🔭 Interested in AI research and astrophysics
+- ❤️ Volunteer for organ and eye donation awareness
 
-### 🛠️ Tech Stack
+<br clear="right" />
+
+<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
+
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=TECH%20STACK&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
 
 <p align="center">
   <img src="./assets/cube.svg" width="380" alt="Tech stack" />
-</p>
-
-<p align="center">
-  <img src="https://user-images.githubusercontent.com/74038190/212257472-08e52665-c503-4bd9-aa20-f5a4dae769b5.gif" width="65" />&nbsp;
-  <img src="https://user-images.githubusercontent.com/74038190/212257454-16e3712e-945a-4ca2-b238-408ad0bf87e6.gif" width="65" />&nbsp;
-  <img src="https://user-images.githubusercontent.com/74038190/212257467-871d32b7-e401-42e8-a166-fcfd7baa4c6b.gif" width="65" />&nbsp;
-  <img src="https://user-images.githubusercontent.com/74038190/212257460-738ff738-247f-4445-a718-cdd0ca76e2db.gif" width="65" />&nbsp;
-  <img src="https://user-images.githubusercontent.com/74038190/212281775-b468df30-4edc-4bf8-a4ee-f52e1aaddc86.gif" width="65" />&nbsp;
-  <img src="https://user-images.githubusercontent.com/74038190/212257465-7ce8d493-cac5-494e-982a-5a9deb852c4b.gif" width="65" />
 </p>
 
 <div align="center">
@@ -92,74 +71,77 @@ const kk = {
 </div>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=FFD43B" />
-  <img src="https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
-  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
-  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
-  <img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F_AWS-232F3E?style=for-the-badge" />
-  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" />
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" />
-  <img src="https://img.shields.io/badge/TensorFlow-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-  <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
-  <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" />
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/Python-0D0000?style=for-the-badge&logo=python&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/C++-0D0000?style=for-the-badge&logo=cplusplus&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/JavaScript-0D0000?style=for-the-badge&logo=javascript&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/TypeScript-0D0000?style=for-the-badge&logo=typescript&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/React-0D0000?style=for-the-badge&logo=react&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/Node.js-0D0000?style=for-the-badge&logo=nodedotjs&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/%E2%98%81%EF%B8%8F_AWS-0D0000?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/Docker-0D0000?style=for-the-badge&logo=docker&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/Pandas-0D0000?style=for-the-badge&logo=pandas&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/NumPy-0D0000?style=for-the-badge&logo=numpy&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/Jupyter-0D0000?style=for-the-badge&logo=jupyter&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/TensorFlow-0D0000?style=for-the-badge&logo=tensorflow&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/PyTorch-0D0000?style=for-the-badge&logo=pytorch&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/scikit--learn-0D0000?style=for-the-badge&logo=scikitlearn&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/Linux-0D0000?style=for-the-badge&logo=linux&logoColor=FF1E1E" />
+  <img src="https://img.shields.io/badge/Git-0D0000?style=for-the-badge&logo=git&logoColor=FF1E1E" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-### 🚀 Featured Projects
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=FEATURED%20PROJECTS&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<h4 align="center"><a href="https://github.com/KK301-DEBUG/Technika-backend">Technika Backend</a></h4>
+<h4 align="center"><a href="https://github.com/KK301-DEBUG/Technika-backend">▸ Technika Backend</a></h4>
 <p>Server for Technika, the annual technical fest of BIT Patna. Handles authentication, alumni registration and ticketing with integrated payment processing and rate limiting.</p>
-<p align="center"><img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" /> <img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" /> <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white" /></p>
+<p align="center"><img src="https://img.shields.io/badge/TypeScript-0D0000?style=flat-square&logo=typescript&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/Fastify-0D0000?style=flat-square&logo=fastify&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/Supabase-0D0000?style=flat-square&logo=supabase&logoColor=FF1E1E" /></p>
 </td>
 <td width="33%" valign="top">
-<h4 align="center"><a href="https://github.com/KK301-DEBUG/airpulse-frontend">AirPulse</a></h4>
+<h4 align="center"><a href="https://github.com/KK301-DEBUG/airpulse-frontend">▸ AirPulse</a></h4>
 <p>Dashboard for a federated air-quality monitoring platform, showing live sensor readings alongside weather data. Built during a hackathon.</p>
-<p align="center"><img src="https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB" /> <img src="https://img.shields.io/badge/Vite-646CFF?style=flat-square&logo=vite&logoColor=white" /> <img src="https://img.shields.io/badge/Firebase-DD2C00?style=flat-square&logo=firebase&logoColor=white" /></p>
+<p align="center"><img src="https://img.shields.io/badge/React-0D0000?style=flat-square&logo=react&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/Vite-0D0000?style=flat-square&logo=vite&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/Firebase-0D0000?style=flat-square&logo=firebase&logoColor=FF1E1E" /></p>
 </td>
 <td width="33%" valign="top">
-<h4 align="center"><a href="https://github.com/KK301-DEBUG/iGOT-backend">iGOT Backend</a></h4>
+<h4 align="center"><a href="https://github.com/KK301-DEBUG/iGOT-backend">▸ iGOT Backend</a></h4>
 <p>Backend for the Smart India Hackathon iGOT MVP: a competency-gap analysis engine with AI-generated quizzes.</p>
-<p align="center"><img src="https://img.shields.io/badge/Fastify-000000?style=flat-square&logo=fastify&logoColor=white" /> <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" /> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square" /></p>
+<p align="center"><img src="https://img.shields.io/badge/Fastify-0D0000?style=flat-square&logo=fastify&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/MongoDB-0D0000?style=flat-square&logo=mongodb&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/OpenAI_API-0D0000?style=flat-square" /></p>
 </td>
 </tr>
 </table>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-### 📊 GitHub Analytics
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=GITHUB%20ANALYTICS&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
 
 <p align="center">
   <img src="./assets/stats3d.svg" width="100%" alt="GitHub analytics" />
 </p>
 
-### 🗓️ Contribution Calendar (3D)
-
 <p align="center">
-  <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/main/profile-3d-contrib/profile-red.svg" width="100%" alt="3D contribution calendar" />
 </p>
 
-<img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
+<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-### 🎮 Contribution Activity
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=CONTRIBUTION%20ACTIVITY&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/output/snake3d.svg" width="100%" alt="Contribution arcade" />
 </p>
 
-### 🤝 Let's Connect
+<p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-I'm open to internships, research collaborations and interesting open-source projects. Feel free to reach out on [LinkedIn](https://www.linkedin.com/in/krishankant-jha-kk00001/).
+<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=LET%27S%20CONNECT&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" />
+  I'm open to internships, research collaborations and interesting open-source projects.<br/>
+  Feel free to reach out on <a href="https://www.linkedin.com/in/krishankant-jha-kk00001/">LinkedIn</a>.
+</p>
+
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,50:3d0000,100:000000&height=130&section=footer" />
 </p>

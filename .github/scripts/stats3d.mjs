@@ -65,25 +65,27 @@ for (const r of u.repositories.nodes)
     l.size += e.size;
   }
 const langs = Object.entries(langMap).sort((a, b) => b[1].size - a[1].size).slice(0, 6);
+const RED = ["#ff1e1e", "#b30000", "#ff6b6b", "#7a0000", "#ffb3b3", "#4a0000"];
+langs.forEach((l, i) => (l[1].color = RED[i]));
 const langTotal = langs.reduce((s, [, l]) => s + l.size, 0) || 1;
 
 const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c]);
 const fmt = (n) => (n >= 1000 ? (n / 1000).toFixed(1) + "k" : String(n));
 
 const tiles = [
-  ["Contributions", cc.contributionCalendar.totalContributions + cc.restrictedContributionsCount, "last 12 months", "#00f7ff"],
-  ["Commits", cc.totalCommitContributions, "last 12 months", "#a78bfa"],
-  ["Pull Requests", u.pullRequests.totalCount, "all time", "#f72585"],
-  ["Stars", stars, "on own repos", "#ffd60a"],
-  ["Repositories", u.repositories.totalCount, "owned", "#7cff6b"],
-  ["Followers", u.followers.totalCount, "on GitHub", "#ff8e3c"],
+  ["Contributions", cc.contributionCalendar.totalContributions + cc.restrictedContributionsCount, "last 12 months", "#ff1e1e"],
+  ["Commits", cc.totalCommitContributions, "last 12 months", "#ff4d4d"],
+  ["Pull Requests", u.pullRequests.totalCount, "all time", "#ff0033"],
+  ["Stars", stars, "on own repos", "#ffffff"],
+  ["Repositories", u.repositories.totalCount, "owned", "#ff8080"],
+  ["Followers", u.followers.totalCount, "on GitHub", "#ff2a2a"],
 ];
 
 const maxW = Math.max(1, ...weeks);
 const bars = weeks.slice(-52).map((v, i) => {
   const h = Math.max(3, Math.round((v / maxW) * 160));
   const t = v / maxW;
-  const col = t === 0 ? "#2a2440" : t < 0.25 ? "#3b5bdb" : t < 0.5 ? "#7048e8" : t < 0.75 ? "#c2255c" : "#00f7ff";
+  const col = t === 0 ? "#2a1010" : t < 0.25 ? "#5c0a0a" : t < 0.5 ? "#a10f0f" : t < 0.75 ? "#e01b1b" : "#ff1e1e";
   return `<div class="bar" style="height:${h}px;--c:${col};animation-delay:${(i * 0.03).toFixed(2)}s" title="${v}"></div>`;
 }).join("");
 
@@ -97,9 +99,9 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" vi
 <style>
 * { margin: 0; padding: 0; box-sizing: border-box; }
 .root { width: 900px; height: 560px; padding: 22px 26px; border-radius: 18px; overflow: hidden;
-  font-family: 'Segoe UI', Ubuntu, Arial, sans-serif; color: #e6e6f0;
-  background: radial-gradient(ellipse at 50% -10%, #2b1055 0%, #0d0221 55%, #05010f 100%); }
-h1 { font-size: 15px; letter-spacing: 4px; color: #a78bfa; text-align: center; font-weight: 600; margin-bottom: 18px; }
+  font-family: 'Segoe UI', Ubuntu, Arial, sans-serif; color: #f0e6e6;
+  background: radial-gradient(ellipse at 50% -10%, #2a0000 0%, #0d0000 55%, #050000 100%); }
+h1 { font-size: 15px; letter-spacing: 4px; color: #ff4d4d; text-align: center; font-weight: 600; margin-bottom: 18px; }
 .persp { perspective: 900px; }
 .tiles { display: flex; gap: 12px; transform: rotateX(14deg); transform-origin: 50% 100%; }
 .tile { flex: 1; height: 112px; border-radius: 12px; padding: 14px 10px; text-align: center;
@@ -111,28 +113,28 @@ h1 { font-size: 15px; letter-spacing: 4px; color: #a78bfa; text-align: center; f
 @keyframes float { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-6px); } }
 .num { font-size: 32px; font-weight: 800; color: #fff; text-shadow: 1px 1px 0 var(--c), 2px 2px 0 color-mix(in srgb, var(--c) 60%, #000), 3px 3px 0 color-mix(in srgb, var(--c) 35%, #000), 0 0 16px var(--c); }
 .lbl { font-size: 12px; font-weight: 600; margin-top: 6px; color: var(--c); letter-spacing: 1px; text-transform: uppercase; }
-.sub { font-size: 10px; color: #8b85a8; margin-top: 2px; }
+.sub { font-size: 10px; color: #b38080; margin-top: 2px; }
 .row { display: flex; gap: 16px; margin-top: 28px; }
-.panel { border-radius: 14px; padding: 14px 16px; background: rgba(255,255,255,.04); border: 1px solid rgba(167,139,250,.35);
-  box-shadow: 0 6px 0 #1b0b3a, 0 20px 30px rgba(0,0,0,.6), inset 0 0 30px rgba(167,139,250,.08); }
+.panel { border-radius: 14px; padding: 14px 16px; background: rgba(255,255,255,.04); border: 1px solid rgba(255,30,30,.35);
+  box-shadow: 0 6px 0 #2a0505, 0 20px 30px rgba(0,0,0,.6), inset 0 0 30px rgba(255,30,30,.08); }
 .chart { flex: 1.9; transform: rotateY(9deg) rotateX(6deg); transform-origin: 0 50%; }
 .side { flex: 1; display: flex; flex-direction: column; gap: 14px; transform: rotateY(-9deg) rotateX(6deg); transform-origin: 100% 50%; }
-.ptitle { font-size: 11px; letter-spacing: 2px; color: #a78bfa; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
+.ptitle { font-size: 11px; letter-spacing: 2px; color: #ff4d4d; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
 .bars { height: 180px; display: flex; align-items: flex-end; gap: 3px; padding: 0 8px 8px 0;
-  border-bottom: 2px solid #3b2a6b; background: repeating-linear-gradient(0deg, transparent 0 29px, rgba(167,139,250,.08) 29px 30px); }
+  border-bottom: 2px solid #4a0a0a; background: repeating-linear-gradient(0deg, transparent 0 29px, rgba(255,30,30,.08) 29px 30px); }
 .bar { flex: 1; position: relative; background: linear-gradient(180deg, var(--c), color-mix(in srgb, var(--c) 40%, #000));
   animation: pulse 3s ease-in-out infinite; box-shadow: 0 0 6px color-mix(in srgb, var(--c) 50%, transparent); }
 .bar::before { content: ""; position: absolute; left: 0; top: -4px; width: 100%; height: 4px; background: color-mix(in srgb, var(--c) 70%, #fff); transform: skewX(-45deg); transform-origin: bottom left; }
 .bar::after { content: ""; position: absolute; right: -4px; top: -2px; width: 4px; height: 100%; background: color-mix(in srgb, var(--c) 30%, #000); transform: skewY(-45deg); transform-origin: top left; }
 @keyframes pulse { 50% { filter: brightness(1.35); } }
-.axis { display: flex; justify-content: space-between; font-size: 10px; color: #8b85a8; margin-top: 6px; }
+.axis { display: flex; justify-content: space-between; font-size: 10px; color: #b38080; margin-top: 6px; }
 .streak { display: flex; justify-content: space-around; text-align: center; }
-.streak .num { font-size: 28px; --c: #f72585; }
-.streak .num.b { --c: #00f7ff; }
+.streak .num { font-size: 28px; --c: #ff0033; }
+.streak .num.b { --c: #ff1e1e; }
 .langbar { display: flex; height: 14px; border-radius: 7px; overflow: hidden; margin-bottom: 10px;
-  box-shadow: 0 3px 0 rgba(0,0,0,.5), 0 0 10px rgba(167,139,250,.3); transform: perspective(300px) rotateX(25deg); }
+  box-shadow: 0 3px 0 rgba(0,0,0,.5), 0 0 10px rgba(255,30,30,.3); transform: perspective(300px) rotateX(25deg); }
 .lang { display: inline-flex; align-items: center; width: 50%; font-size: 11px; margin-bottom: 4px; }
-.lang b { margin-left: auto; padding-right: 10px; color: #8b85a8; font-weight: 500; }
+.lang b { margin-left: auto; padding-right: 10px; color: #b38080; font-weight: 500; }
 .dot { width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; box-shadow: 0 0 6px currentColor; }
 </style>
 <h1>GITHUB ANALYTICS · ${esc(user).toUpperCase()}</h1>

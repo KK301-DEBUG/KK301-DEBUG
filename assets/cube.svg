@@ -17,16 +17,16 @@
           display: flex; flex-direction: column; align-items: center; justify-content: center;
           font-size: 22px; font-weight: 700; letter-spacing: 2px; color: #fff;
           border: 2px solid currentColor; border-radius: 10px;
-          background: rgba(120, 60, 255, .06);
+          background: rgba(255, 30, 30, .06);
           box-shadow: 0 0 18px currentColor, inset 0 0 18px currentColor;
         }
         .face span { font-size: 11px; opacity: .8; margin-top: 6px; letter-spacing: 3px; }
-        .f1 { transform: rotateY(0deg) translateZ(75px); color: #00f7ff; }
-        .f2 { transform: rotateY(90deg) translateZ(75px); color: #f72585; }
-        .f3 { transform: rotateY(180deg) translateZ(75px); color: #ffd60a; }
-        .f4 { transform: rotateY(-90deg) translateZ(75px); color: #7cff6b; }
-        .f5 { transform: rotateX(90deg) translateZ(75px); color: #a78bfa; }
-        .f6 { transform: rotateX(-90deg) translateZ(75px); color: #ff8e3c; }
+        .f1 { transform: rotateY(0deg) translateZ(75px); color: #ff1e1e; }
+        .f2 { transform: rotateY(90deg) translateZ(75px); color: #ff0033; }
+        .f3 { transform: rotateY(180deg) translateZ(75px); color: #ffffff; }
+        .f4 { transform: rotateY(-90deg) translateZ(75px); color: #ff8080; }
+        .f5 { transform: rotateX(90deg) translateZ(75px); color: #ff4d4d; }
+        .f6 { transform: rotateX(-90deg) translateZ(75px); color: #ff2a2a; }
         @keyframes spin {
           from { transform: rotateX(-22deg) rotateY(0deg); }
           to   { transform: rotateX(-22deg) rotateY(360deg); }
@@ -37,10 +37,10 @@
         .inner .f3 { transform: rotateY(180deg) translateZ(35px); } .inner .f4 { transform: rotateY(-90deg) translateZ(35px); }
         .inner .f5 { transform: rotateX(90deg) translateZ(35px); } .inner .f6 { transform: rotateX(-90deg) translateZ(35px); }
         @keyframes spin2 { from { transform: rotateX(0deg) rotateY(360deg) rotateZ(0deg); } to { transform: rotateX(360deg) rotateY(0deg) rotateZ(360deg); } }
-        .label { position: absolute; margin-top: 290px; font-size: 14px; letter-spacing: 6px; color: #00f7ff; text-shadow: 0 0 8px #00f7ff, 0 0 16px #00f7ff; }
+        .label { position: absolute; margin-top: 290px; font-size: 14px; letter-spacing: 6px; color: #ff1e1e; text-shadow: 0 0 8px #ff1e1e, 0 0 16px #ff1e1e; }
         .shadow {
           position: absolute; width: 170px; height: 30px; margin-top: 235px; border-radius: 50%;
-          background: radial-gradient(closest-side, rgba(167,139,250,.55), transparent);
+          background: radial-gradient(closest-side, rgba(255,30,30,.55), transparent);
           animation: glow 3s ease-in-out infinite alternate;
         }
         @keyframes glow { from { opacity: .4; } to { opacity: 1; } }
