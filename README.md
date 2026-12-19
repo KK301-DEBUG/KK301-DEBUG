@@ -139,25 +139,10 @@ const kk = {
 ### 📊 GitHub Analytics
 
 <p align="center">
-  <img height="195" src="https://github-readme-stats.vercel.app/api?username=KK301-DEBUG&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&border_radius=10" />
-  <img height="195" src="https://github-readme-stats.vercel.app/api/top-langs/?username=KK301-DEBUG&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&border_radius=10" />
+  <img src="./assets/stats3d.svg" width="100%" alt="GitHub analytics" />
 </p>
 
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=KK301-DEBUG&theme=tokyonight&hide_border=true&border_radius=10" />
-</p>
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=KK301-DEBUG&theme=tokyonight" width="100%" />
-</p>
-
-<p align="center">
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=KK301-DEBUG&theme=tokyonight" />
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=KK301-DEBUG&theme=tokyonight" />
-  <img width="32%" src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=KK301-DEBUG&theme=tokyonight&utcOffset=5.5" />
-</p>
-
-### 🗓️ Contribution Calendar
+### 🗓️ Contribution Calendar (3D)
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
