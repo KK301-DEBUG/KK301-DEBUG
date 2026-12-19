@@ -1,9 +1,20 @@
 #!/usr/bin/env python3
 """Generates terminal-themed SVG assets for the KK301-DEBUG profile README."""
+from datetime import datetime, timezone
 from html import escape
+import json
 import os
 
 OUT = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "..", "assets")
+LIVE_PATH = os.path.join(os.path.dirname(os.path.abspath(__file__)), "..", "data", "live.json")
+try:
+    with open(LIVE_PATH, encoding="utf-8") as f:
+        LIVE = json.load(f)
+except FileNotFoundError:
+    LIVE = {}
+NOW = datetime.fromisoformat(LIVE["generatedAt"].replace("Z", "+00:00")) if "generatedAt" in LIVE else datetime.now(timezone.utc)
+KVER = f"6.{NOW:%y}.{NOW.timetuple().tm_yday}"
+
 FONT = "'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,monospace"
 RED, BRED, DRED, DIM, WHITE = "#ff1e1e", "#ff4d4d", "#8b0000", "#a06060", "#f2f2f2"
 
@@ -64,14 +75,17 @@ KK = [
 def boot():
     w, h = 900, 436
     lines, y, d = [], 52, 0.2
+    repos, stars = LIVE.get("ownRepos", "?"), LIVE.get("stars", 0)
+    contrib = LIVE.get("contributions")
+    push = LIVE.get("lastPush") or {}
     log = [
-        ("[    0.000000] ", "Linux version 6.9.0-kk301 (krish@iitm) #1 SMP PREEMPT_DYNAMIC", None),
+        ("[    0.000000] ", f"Linux version {KVER}-kk301 (krish@iitm) #{LIVE.get('publicRepos', 1)} SMP PREEMPT_DYNAMIC {NOW:%a %b %d %Y}", None),
         ("[    0.412337] ", "Command line: BOOT_IMAGE=/vmlinuz-kk301 root=/dev/brain quiet", None),
         ("[  ", "OK", "  ] Started Python 3 data-science runtime."),
-        ("[  ", "OK", "  ] Mounted /home/krish/projects."),
-        ("[  ", "OK", "  ] Started TypeScript backend service (fastify)."),
+        ("[  ", "OK", f"  ] Synced {repos} repositories ({stars} ★)."),
+        ("[  ", "OK", f"  ] Indexed {contrib if contrib is not None else 'all'} contributions from the last 12 months."),
+        ("[  ", "OK", f"  ] Latest push: {push.get('repo', 'n/a')} ({push.get('date', 'n/a')})."),
         ("[  ", "OK", "  ] Reached target AWS Cloud."),
-        ("[  ", "OK", "  ] Loaded kernel modules: ml, ai, astrophysics."),
     ]
     for a, b, c in log:
         if c is None:
@@ -88,7 +102,7 @@ def boot():
         d += 0.08
     d += 0.3
     side = [
-        [(WHITE, "KK301-OS 6.9 "), (DIM, "tty1")],
+        [(WHITE, f"KK301-OS {KVER} "), (DIM, "tty1")],
         [(DIM, "Krishankant Jha (K.K)")],
         [(DIM, "Data Science · Cloud · Backend")],
         [(DIM, "IIT Madras · BIT Mesra")],
@@ -102,7 +116,9 @@ def boot():
     lines.append(t(24, y, [(WHITE, "kk301 login: "), (RED, "krishankant")], 14, "in", d))
     y += 22
     d += 0.5
-    lines.append(t(24, y, [(WHITE, "Last login: "), (DIM, "today on tty1  ·  "), (WHITE, "Welcome back, K.K")], 14, "in", d))
+    la = LIVE.get("lastActivity") or {}
+    last = f"{la['day']} {la['time']} UTC on {la['repo'].split('/')[-1]}  ·  " if la else "today on tty1  ·  "
+    lines.append(t(24, y, [(WHITE, "Last login: "), (DIM, last), (WHITE, "Welcome back, K.K")], 14, "in", d))
     y += 26
     d += 0.4
     lines.append(t(24, y, [(RED, "krish@kk301"), (WHITE, ":"), (BRED, "~"), (WHITE, "$ ")], 14, "in", d))
@@ -123,9 +139,9 @@ TUX = [
 
 
 def neofetch():
-    w, h = 900, 400
+    w, h = 900, 450
     body = [t(24, 56, [(RED, "krish@kk301"), (WHITE, ":"), (BRED, "~"), (WHITE, "$ neofetch")], 14)]
-    y = 110
+    y = 140
     for i, row in enumerate(TUX):
         body.append(t(40, y, [(RED if i else BRED, row)], 18, "in", 0.2 + i * 0.05))
         y += 24
@@ -142,7 +158,9 @@ def neofetch():
         ("Cloud", "AWS, Docker, Linux"),
         ("AI / ML", "scikit-learn, TensorFlow, PyTorch, Pandas"),
         ("Certs", "AWS Academy Graduate, HackerRank Python"),
-        ("Uptime", "always learning"),
+        ("Packages", f"{LIVE.get('ownRepos', '?')} repos · {LIVE.get('stars', 0)} star{'s' * (LIVE.get('stars', 0) != 1)} · {LIVE.get('followers', 0)} follower{'s' * (LIVE.get('followers', 0) != 1)}"),
+        ("Last push", f"{(LIVE.get('lastPush') or {}).get('repo', 'n/a')} · {(LIVE.get('lastPush') or {}).get('date', '')}"),
+        ("Uptime", LIVE.get("uptime", "always learning")),
     ]
     y, d = 76, 0.6
     for k, v in info:
@@ -179,6 +197,7 @@ PROMPTS = {
     "projects": ("~/projects", "ls -la --featured"),
     "analytics": ("~", "gh stats --user KK301-DEBUG"),
     "activity": ("~/games", "./contribution-arcade"),
+    "log": ("~", "tail -f ~/.github/activity.log"),
     "connect": ("~", "./contact.sh --open"),
 }
 
