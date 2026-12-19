@@ -39,6 +39,10 @@
   <img src="https://img.shields.io/badge/%F0%9F%A4%9D_Open_to_Collaborate-00C853?style=flat-square" />
 </p>
 
+<p align="center">
+  <img src="./assets/hero3d.svg" width="100%" alt="3D hero" />
+</p>
+
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
 ### 🧠 About Me
@@ -63,6 +67,10 @@ const kk = {
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=800&size=22&pause=800&color=F72585&center=true&vCenter=true&width=700&lines=%3E+loading+weapons...;%3E+languages.exe+%E2%9C%94;%3E+frameworks.dll+%E2%9C%94;%3E+cloud.sys+%E2%9C%94;%3E+ai_core.bin+%E2%9C%94;%3E+ALL+SYSTEMS+ONLINE+%F0%9F%9A%80" alt="loading" />
+</p>
+
+<p align="center">
+  <img src="./assets/cube.svg" width="380" alt="3D core" />
 </p>
 
 <p align="center">
@@ -148,6 +156,10 @@ const kk = {
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/main/profile-3d-contrib/profile-night-rainbow.svg" width="100%" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/main/profile-3d-contrib/profile-season-animate.svg" width="100%" />
 </p>
 
 ### 🏆 Trophies

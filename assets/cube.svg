@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="320" viewBox="0 0 420 320">
+  <foreignObject width="420" height="320">
+    <div xmlns="http://www.w3.org/1999/xhtml" class="stage">
+      <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        .stage {
+          width: 420px; height: 320px; display: flex; align-items: center; justify-content: center;
+          perspective: 700px; background: transparent;
+          font-family: Consolas, 'Courier New', monospace;
+        }
+        .cube {
+          position: relative; width: 150px; height: 150px; transform-style: preserve-3d;
+          animation: spin 12s linear infinite;
+        }
+        .face {
+          position: absolute; width: 150px; height: 150px;
+          display: flex; flex-direction: column; align-items: center; justify-content: center;
+          font-size: 22px; font-weight: 700; letter-spacing: 2px; color: #fff;
+          border: 2px solid currentColor; border-radius: 10px;
+          background: rgba(120, 60, 255, .06);
+          box-shadow: 0 0 18px currentColor, inset 0 0 18px currentColor;
+        }
+        .face span { font-size: 11px; opacity: .8; margin-top: 6px; letter-spacing: 3px; }
+        .f1 { transform: rotateY(0deg) translateZ(75px); color: #00f7ff; }
+        .f2 { transform: rotateY(90deg) translateZ(75px); color: #f72585; }
+        .f3 { transform: rotateY(180deg) translateZ(75px); color: #ffd60a; }
+        .f4 { transform: rotateY(-90deg) translateZ(75px); color: #7cff6b; }
+        .f5 { transform: rotateX(90deg) translateZ(75px); color: #a78bfa; }
+        .f6 { transform: rotateX(-90deg) translateZ(75px); color: #ff8e3c; }
+        @keyframes spin {
+          from { transform: rotateX(-22deg) rotateY(0deg); }
+          to   { transform: rotateX(-22deg) rotateY(360deg); }
+        }
+        .inner { position: absolute; left: 40px; top: 40px; width: 70px; height: 70px; transform-style: preserve-3d; animation: spin2 6s linear infinite; }
+        .inner .face { width: 70px; height: 70px; border-radius: 6px; }
+        .inner .f1 { transform: translateZ(35px); } .inner .f2 { transform: rotateY(90deg) translateZ(35px); }
+        .inner .f3 { transform: rotateY(180deg) translateZ(35px); } .inner .f4 { transform: rotateY(-90deg) translateZ(35px); }
+        .inner .f5 { transform: rotateX(90deg) translateZ(35px); } .inner .f6 { transform: rotateX(-90deg) translateZ(35px); }
+        @keyframes spin2 { from { transform: rotateX(0deg) rotateY(360deg) rotateZ(0deg); } to { transform: rotateX(360deg) rotateY(0deg) rotateZ(360deg); } }
+        .label { position: absolute; margin-top: 290px; font-size: 14px; letter-spacing: 6px; color: #00f7ff; text-shadow: 0 0 8px #00f7ff, 0 0 16px #00f7ff; }
+        .shadow {
+          position: absolute; width: 170px; height: 30px; margin-top: 235px; border-radius: 50%;
+          background: radial-gradient(closest-side, rgba(167,139,250,.55), transparent);
+          animation: glow 3s ease-in-out infinite alternate;
+        }
+        @keyframes glow { from { opacity: .4; } to { opacity: 1; } }
+      </style>
+      <div class="shadow"></div>
+      <div class="cube">
+        <div class="face f1"></div>
+        <div class="face f2"></div>
+        <div class="face f3"></div>
+        <div class="face f4"></div>
+        <div class="face f5"></div>
+        <div class="face f6"></div>
+        <div class="inner"><div class="face f1"></div><div class="face f2"></div><div class="face f3"></div><div class="face f4"></div><div class="face f5"></div><div class="face f6"></div></div>
+      </div>
+      <div class="label">&lt;/&gt; DEV CORE ONLINE</div>
+    </div>
+  </foreignObject>
+</svg>
