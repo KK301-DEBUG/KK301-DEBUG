@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="400" viewBox="0 0 900 400">
+<style>
+  text { font-family: 'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,monospace; white-space: pre; }
+  .scan { fill: url(#scan); pointer-events: none; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .in { opacity: 0; animation: show .01s linear forwards; }
+  @keyframes show { to { opacity: 1; } }
+</style>
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".22"/></pattern>
+  <filter id="glow" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="1.3"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".75"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="898" height="398" rx="10" fill="#070000" stroke="#8b0000" stroke-width="1.5"/>
+<path d="M1 11 a10 10 0 0 1 10 -10 h878 a10 10 0 0 1 10 10 v19 h-898 z" fill="#1a0000"/>
+<line x1="1" y1="30" x2="899" y2="30" stroke="#8b0000" stroke-width="1"/>
+<circle cx="18" cy="15.5" r="5" fill="#ff1e1e"/><circle cx="35" cy="15.5" r="5" fill="#b30000"/><circle cx="52" cy="15.5" r="5" fill="#5c0000"/>
+<text x="450.0" y="20" text-anchor="middle" font-size="12" fill="#a06060">krish@kk301: ~ — neofetch</text>
+<g filter="url(#glow)">
+<text x="24" y="56" font-size="14"><tspan fill="#ff1e1e">krish@kk301</tspan><tspan fill="#f2f2f2">:</tspan><tspan fill="#ff4d4d">~</tspan><tspan fill="#f2f2f2">$ neofetch</tspan></text>
+<text x="40" y="110" font-size="18" class="in" style="animation-delay:0.20s"><tspan fill="#ff4d4d">         .--.        </tspan></text>
+<text x="40" y="134" font-size="18" class="in" style="animation-delay:0.25s"><tspan fill="#ff1e1e">        |o_o |       </tspan></text>
+<text x="40" y="158" font-size="18" class="in" style="animation-delay:0.30s"><tspan fill="#ff1e1e">        |:_/ |       </tspan></text>
+<text x="40" y="182" font-size="18" class="in" style="animation-delay:0.35s"><tspan fill="#ff1e1e">       //   \ \      </tspan></text>
+<text x="40" y="206" font-size="18" class="in" style="animation-delay:0.40s"><tspan fill="#ff1e1e">      (|     | )     </tspan></text>
+<text x="40" y="230" font-size="18" class="in" style="animation-delay:0.45s"><tspan fill="#ff1e1e">     /&#x27;\_   _/`\     </tspan></text>
+<text x="40" y="254" font-size="18" class="in" style="animation-delay:0.50s"><tspan fill="#ff1e1e">     \___)=(___/     </tspan></text>
+<text x="330" y="76" font-size="14" class="in" style="animation-delay:0.60s"><tspan fill="#ff1e1e">krish</tspan><tspan fill="#f2f2f2">@</tspan><tspan fill="#ff1e1e">kk301</tspan></text>
+<text x="330" y="98" font-size="14" class="in" style="animation-delay:0.72s"><tspan fill="#a06060">──────────────────────────</tspan></text>
+<text x="330" y="120" font-size="14" class="in" style="animation-delay:0.84s"><tspan fill="#ff1e1e">OS: </tspan><tspan fill="#f2f2f2">KK301-OS x86_64</tspan></text>
+<text x="330" y="142" font-size="14" class="in" style="animation-delay:0.96s"><tspan fill="#ff1e1e">Host: </tspan><tspan fill="#f2f2f2">IIT Madras · BIT Mesra</tspan></text>
+<text x="330" y="164" font-size="14" class="in" style="animation-delay:1.08s"><tspan fill="#ff1e1e">Kernel: </tspan><tspan fill="#f2f2f2">Data Science Intern @ SkillCraft</tspan></text>
+<text x="330" y="186" font-size="14" class="in" style="animation-delay:1.20s"><tspan fill="#ff1e1e">Shell: </tspan><tspan fill="#f2f2f2">bash · python3 · node</tspan></text>
+<text x="330" y="208" font-size="14" class="in" style="animation-delay:1.32s"><tspan fill="#ff1e1e">Languages: </tspan><tspan fill="#f2f2f2">Python, C++, JavaScript, TypeScript, PHP</tspan></text>
+<text x="330" y="230" font-size="14" class="in" style="animation-delay:1.44s"><tspan fill="#ff1e1e">Frameworks: </tspan><tspan fill="#f2f2f2">React, Node.js, Express, Fastify</tspan></text>
+<text x="330" y="252" font-size="14" class="in" style="animation-delay:1.56s"><tspan fill="#ff1e1e">Databases: </tspan><tspan fill="#f2f2f2">MongoDB, MySQL, PostgreSQL, Supabase</tspan></text>
+<text x="330" y="274" font-size="14" class="in" style="animation-delay:1.68s"><tspan fill="#ff1e1e">Cloud: </tspan><tspan fill="#f2f2f2">AWS, Docker, Linux</tspan></text>
+<text x="330" y="296" font-size="14" class="in" style="animation-delay:1.80s"><tspan fill="#ff1e1e">AI / ML: </tspan><tspan fill="#f2f2f2">scikit-learn, TensorFlow, PyTorch, Pandas</tspan></text>
+<text x="330" y="318" font-size="14" class="in" style="animation-delay:1.92s"><tspan fill="#ff1e1e">Certs: </tspan><tspan fill="#f2f2f2">AWS Academy Graduate, HackerRank Python</tspan></text>
+<text x="330" y="340" font-size="14" class="in" style="animation-delay:2.04s"><tspan fill="#ff1e1e">Uptime: </tspan><tspan fill="#f2f2f2">always learning</tspan></text>
+<rect x="330" y="356" width="30" height="16" fill="#1a0000" class="in" style="animation-delay:2.16s"/>
+<rect x="360" y="356" width="30" height="16" fill="#3d0000" class="in" style="animation-delay:2.16s"/>
+<rect x="390" y="356" width="30" height="16" fill="#5c0a0a" class="in" style="animation-delay:2.16s"/>
+<rect x="420" y="356" width="30" height="16" fill="#8b0000" class="in" style="animation-delay:2.16s"/>
+<rect x="450" y="356" width="30" height="16" fill="#b30000" class="in" style="animation-delay:2.16s"/>
+<rect x="480" y="356" width="30" height="16" fill="#e01b1b" class="in" style="animation-delay:2.16s"/>
+<rect x="510" y="356" width="30" height="16" fill="#ff4d4d" class="in" style="animation-delay:2.16s"/>
+<rect x="540" y="356" width="30" height="16" fill="#ffb3b3" class="in" style="animation-delay:2.16s"/>
+</g>
+<rect x="2" y="31" width="896" height="367" class="scan"/>
+<rect x="2" y="31" width="896" height="367" rx="9" fill="url(#vig)" pointer-events="none"/>
+</svg>

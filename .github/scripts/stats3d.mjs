@@ -101,7 +101,7 @@ const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="900" height="560" vi
 .root { width: 900px; height: 560px; padding: 22px 26px; border-radius: 18px; overflow: hidden;
   font-family: 'Segoe UI', Ubuntu, Arial, sans-serif; color: #f0e6e6;
   background: radial-gradient(ellipse at 50% -10%, #2a0000 0%, #0d0000 55%, #050000 100%); }
-h1 { font-size: 15px; letter-spacing: 4px; color: #ff4d4d; text-align: center; font-weight: 600; margin-bottom: 18px; }
+h1 { font-family: Consolas, 'DejaVu Sans Mono', monospace; font-size: 15px; letter-spacing: 2px; color: #ff4d4d; text-align: center; font-weight: 600; margin-bottom: 18px; }
 .persp { perspective: 900px; }
 .tiles { display: flex; gap: 12px; transform: rotateX(14deg); transform-origin: 50% 100%; }
 .tile { flex: 1; height: 112px; border-radius: 12px; padding: 14px 10px; text-align: center;
@@ -119,7 +119,7 @@ h1 { font-size: 15px; letter-spacing: 4px; color: #ff4d4d; text-align: center; f
   box-shadow: 0 6px 0 #2a0505, 0 20px 30px rgba(0,0,0,.6), inset 0 0 30px rgba(255,30,30,.08); }
 .chart { flex: 1.9; transform: rotateY(9deg) rotateX(6deg); transform-origin: 0 50%; }
 .side { flex: 1; display: flex; flex-direction: column; gap: 14px; transform: rotateY(-9deg) rotateX(6deg); transform-origin: 100% 50%; }
-.ptitle { font-size: 11px; letter-spacing: 2px; color: #ff4d4d; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
+.ptitle { font-family: Consolas, 'DejaVu Sans Mono', monospace; font-size: 11px; letter-spacing: 2px; color: #ff4d4d; text-transform: uppercase; margin-bottom: 10px; font-weight: 600; }
 .bars { height: 180px; display: flex; align-items: flex-end; gap: 3px; padding: 0 8px 8px 0;
   border-bottom: 2px solid #4a0a0a; background: repeating-linear-gradient(0deg, transparent 0 29px, rgba(255,30,30,.08) 29px 30px); }
 .bar { flex: 1; position: relative; background: linear-gradient(180deg, var(--c), color-mix(in srgb, var(--c) 40%, #000));
@@ -137,7 +137,7 @@ h1 { font-size: 15px; letter-spacing: 4px; color: #ff4d4d; text-align: center; f
 .lang b { margin-left: auto; padding-right: 10px; color: #b38080; font-weight: 500; }
 .dot { width: 9px; height: 9px; border-radius: 50%; margin-right: 6px; box-shadow: 0 0 6px currentColor; }
 </style>
-<h1>GITHUB ANALYTICS · ${esc(user).toUpperCase()}</h1>
+<h1>krish@kk301:~$ gh stats --user ${esc(user)}</h1>
 <div class="persp"><div class="tiles">
 ${tiles.map(([l, n, s, c]) => `<div class="tile" style="--c:${c}"><div class="num">${fmt(n)}</div><div class="lbl">${l}</div><div class="sub">${s}</div></div>`).join("\n")}
 </div></div>

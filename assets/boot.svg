@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="436" viewBox="0 0 900 436">
+<style>
+  text { font-family: 'JetBrains Mono','Fira Code',Consolas,'DejaVu Sans Mono','Liberation Mono',Menlo,monospace; white-space: pre; }
+  .scan { fill: url(#scan); pointer-events: none; }
+  .blink { animation: blink 1s steps(1) infinite; }
+  @keyframes blink { 50% { opacity: 0; } }
+  .in { opacity: 0; animation: show .01s linear forwards; }
+  @keyframes show { to { opacity: 1; } }
+</style>
+<defs>
+  <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="2" fill="#000" opacity=".22"/></pattern>
+  <filter id="glow" x="-5%" y="-30%" width="110%" height="160%"><feGaussianBlur stdDeviation="1.3"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <radialGradient id="vig" cx="50%" cy="50%" r="75%"><stop offset="60%" stop-color="#000" stop-opacity="0"/><stop offset="100%" stop-color="#000" stop-opacity=".75"/></radialGradient>
+</defs>
+<rect x="1" y="1" width="898" height="434" rx="10" fill="#070000" stroke="#8b0000" stroke-width="1.5"/>
+<path d="M1 11 a10 10 0 0 1 10 -10 h878 a10 10 0 0 1 10 10 v19 h-898 z" fill="#1a0000"/>
+<line x1="1" y1="30" x2="899" y2="30" stroke="#8b0000" stroke-width="1"/>
+<circle cx="18" cy="15.5" r="5" fill="#ff1e1e"/><circle cx="35" cy="15.5" r="5" fill="#b30000"/><circle cx="52" cy="15.5" r="5" fill="#5c0000"/>
+<text x="450.0" y="20" text-anchor="middle" font-size="12" fill="#a06060">krish@kk301: ~ — boot</text>
+<g filter="url(#glow)">
+<text x="24" y="52" font-size="13" class="in" style="animation-delay:0.20s"><tspan fill="#a06060">[    0.000000] </tspan><tspan fill="#f2f2f2">Linux version 6.9.0-kk301 (krish@iitm) #1 SMP PREEMPT_DYNAMIC</tspan></text>
+<text x="24" y="73" font-size="13" class="in" style="animation-delay:0.55s"><tspan fill="#a06060">[    0.412337] </tspan><tspan fill="#f2f2f2">Command line: BOOT_IMAGE=/vmlinuz-kk301 root=/dev/brain quiet</tspan></text>
+<text x="24" y="94" font-size="13" class="in" style="animation-delay:0.90s"><tspan fill="#f2f2f2">[  </tspan><tspan fill="#ff1e1e">OK</tspan><tspan fill="#f2f2f2">  ] Started Python 3 data-science runtime.</tspan></text>
+<text x="24" y="115" font-size="13" class="in" style="animation-delay:1.25s"><tspan fill="#f2f2f2">[  </tspan><tspan fill="#ff1e1e">OK</tspan><tspan fill="#f2f2f2">  ] Mounted /home/krish/projects.</tspan></text>
+<text x="24" y="136" font-size="13" class="in" style="animation-delay:1.60s"><tspan fill="#f2f2f2">[  </tspan><tspan fill="#ff1e1e">OK</tspan><tspan fill="#f2f2f2">  ] Started TypeScript backend service (fastify).</tspan></text>
+<text x="24" y="157" font-size="13" class="in" style="animation-delay:1.95s"><tspan fill="#f2f2f2">[  </tspan><tspan fill="#ff1e1e">OK</tspan><tspan fill="#f2f2f2">  ] Reached target AWS Cloud.</tspan></text>
+<text x="24" y="178" font-size="13" class="in" style="animation-delay:2.30s"><tspan fill="#f2f2f2">[  </tspan><tspan fill="#ff1e1e">OK</tspan><tspan fill="#f2f2f2">  ] Loaded kernel modules: ml, ai, astrophysics.</tspan></text>
+<text x="70" y="211" font-size="20" class="in" style="animation-delay:2.65s" textLength="470" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff1e1e">██╗  ██╗██╗  ██╗██████╗  ██████╗  ██╗</tspan></text>
+<text x="70" y="233" font-size="20" class="in" style="animation-delay:2.73s" textLength="470" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff1e1e">██║ ██╔╝██║ ██╔╝╚════██╗██╔═████╗███║</tspan></text>
+<text x="70" y="255" font-size="20" class="in" style="animation-delay:2.81s" textLength="470" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff1e1e">█████╔╝ █████╔╝  █████╔╝██║██╔██║╚██║</tspan></text>
+<text x="70" y="277" font-size="20" class="in" style="animation-delay:2.89s" textLength="470" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff1e1e">██╔═██╗ ██╔═██╗  ╚═══██╗████╔╝██║ ██║</tspan></text>
+<text x="70" y="299" font-size="20" class="in" style="animation-delay:2.97s" textLength="470" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff1e1e">██║  ██╗██║  ██╗██████╔╝╚██████╔╝ ██║</tspan></text>
+<text x="70" y="321" font-size="20" class="in" style="animation-delay:3.05s" textLength="470" lengthAdjust="spacingAndGlyphs"><tspan fill="#ff1e1e">╚═╝  ╚═╝╚═╝  ╚═╝╚═════╝  ╚═════╝  ╚═╝</tspan></text>
+<text x="580" y="225" font-size="13" class="in" style="animation-delay:3.43s"><tspan fill="#f2f2f2">KK301-OS 6.9 </tspan><tspan fill="#a06060">tty1</tspan></text>
+<text x="580" y="248" font-size="13" class="in" style="animation-delay:3.43s"><tspan fill="#a06060">Krishankant Jha (K.K)</tspan></text>
+<text x="580" y="271" font-size="13" class="in" style="animation-delay:3.43s"><tspan fill="#a06060">Data Science · Cloud · Backend</tspan></text>
+<text x="580" y="294" font-size="13" class="in" style="animation-delay:3.43s"><tspan fill="#a06060">IIT Madras · BIT Mesra</tspan></text>
+<text x="24" y="359" font-size="14" class="in" style="animation-delay:3.83s"><tspan fill="#f2f2f2">kk301 login: </tspan><tspan fill="#ff1e1e">krishankant</tspan></text>
+<text x="24" y="381" font-size="14" class="in" style="animation-delay:4.33s"><tspan fill="#f2f2f2">Last login: </tspan><tspan fill="#a06060">today on tty1  ·  </tspan><tspan fill="#f2f2f2">Welcome back, K.K</tspan></text>
+<text x="24" y="407" font-size="14" class="in" style="animation-delay:4.73s"><tspan fill="#ff1e1e">krish@kk301</tspan><tspan fill="#f2f2f2">:</tspan><tspan fill="#ff4d4d">~</tspan><tspan fill="#f2f2f2">$ </tspan></text>
+<rect x="138" y="394" width="9" height="16" fill="#ff1e1e" class="in blink" style="animation:show .01s linear 4.73s forwards, blink 1s steps(1) 4.73s infinite"/>
+</g>
+<rect x="2" y="31" width="896" height="403" class="scan"/>
+<rect x="2" y="31" width="896" height="403" rx="9" fill="url(#vig)" pointer-events="none"/>
+</svg>

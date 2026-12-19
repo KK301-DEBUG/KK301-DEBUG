@@ -1,15 +1,15 @@
 <!-- Header -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=venom&color=0:000000,50:8b0000,100:000000&height=300&section=header&text=KRISHANKANT%20JHA&fontSize=70&fontColor=ffffff&animation=twinkling&fontAlignY=40&desc=Data%20Science%20%E2%80%A2%20Cloud%20%E2%80%A2%20Backend%20%E2%80%A2%20AI&descAlignY=62&descSize=20&stroke=ff1e1e&strokeWidth=2" />
+  <img src="./assets/boot.svg" width="100%" alt="KK301 boot" />
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=30&duration=2500&pause=600&color=FF1E1E&center=true&vCenter=true&width=800&height=60&lines=Software+Developer+%7C+Data+Science+%7C+Cloud" alt="Title" />
+  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=900&size=30&duration=2500&pause=600&color=FF1E1E&center=true&vCenter=true&width=800&height=60&lines=%24+echo+%24ROLE;Software+Developer+%7C+Data+Science+%7C+Cloud" alt="Title" />
 </p>
 
 <p align="center">
   <a href="https://github.com/KK301-DEBUG">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Krishankant+Jha;Student+at+IIT+Madras+%26+BIT+Mesra;Data+Science+Intern+%40+SkillCraft+Technology;Backend+development+with+TypeScript+%26+Python;AWS+Academy+Graduate;Interested+in+AI+%26+Astrophysics" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=%3E+Hi%2C+I'm+Krishankant+Jha;%3E+Student+at+IIT+Madras+%26+BIT+Mesra;%3E+Data+Science+Intern+%40+SkillCraft+Technology;%3E+Backend+development+with+TypeScript+%26+Python;%3E+AWS+Academy+Graduate;%3E+Interested+in+AI+%26+Astrophysics" alt="Typing SVG" />
   </a>
 </p>
 
@@ -29,13 +29,9 @@
   <img src="https://img.shields.io/badge/Open_to_Collaborate-0D0000?style=flat-square&labelColor=8B0000&label=%F0%9F%A4%9D" />
 </p>
 
-<p align="center">
-  <img src="./assets/hero3d.svg" width="100%" alt="Banner" />
-</p>
-
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=ABOUT%20ME&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
+<img src="./assets/prompt-about.svg" width="100%" alt="$ about" />
 
 <img align="right" width="400" src="./assets/terminal.svg" alt="Terminal" />
 
@@ -51,10 +47,10 @@ I'm a student at **IIT Madras** and **BIT Mesra**, currently working as a **Data
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=TECH%20STACK&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
+<img src="./assets/prompt-stack.svg" width="100%" alt="$ stack" />
 
 <p align="center">
-  <img src="./assets/cube.svg" width="380" alt="Tech stack" />
+  <img src="./assets/neofetch.svg" width="100%" alt="neofetch" />
 </p>
 
 <div align="center">
@@ -91,22 +87,22 @@ I'm a student at **IIT Madras** and **BIT Mesra**, currently working as a **Data
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=FEATURED%20PROJECTS&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
+<img src="./assets/prompt-projects.svg" width="100%" alt="$ projects" />
 
 <table>
 <tr>
 <td width="33%" valign="top">
-<h4 align="center"><a href="https://github.com/KK301-DEBUG/Technika-backend">▸ Technika Backend</a></h4>
+<h4 align="center"><a href="https://github.com/KK301-DEBUG/Technika-backend"><code>~/projects/technika-backend/</code></a></h4>
 <p>Server for Technika, the annual technical fest of BIT Patna. Handles authentication, alumni registration and ticketing with integrated payment processing and rate limiting.</p>
 <p align="center"><img src="https://img.shields.io/badge/TypeScript-0D0000?style=flat-square&logo=typescript&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/Fastify-0D0000?style=flat-square&logo=fastify&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/Supabase-0D0000?style=flat-square&logo=supabase&logoColor=FF1E1E" /></p>
 </td>
 <td width="33%" valign="top">
-<h4 align="center"><a href="https://github.com/KK301-DEBUG/airpulse-frontend">▸ AirPulse</a></h4>
+<h4 align="center"><a href="https://github.com/KK301-DEBUG/airpulse-frontend"><code>~/projects/airpulse/</code></a></h4>
 <p>Dashboard for a federated air-quality monitoring platform, showing live sensor readings alongside weather data. Built during a hackathon.</p>
 <p align="center"><img src="https://img.shields.io/badge/React-0D0000?style=flat-square&logo=react&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/Vite-0D0000?style=flat-square&logo=vite&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/Firebase-0D0000?style=flat-square&logo=firebase&logoColor=FF1E1E" /></p>
 </td>
 <td width="33%" valign="top">
-<h4 align="center"><a href="https://github.com/KK301-DEBUG/iGOT-backend">▸ iGOT Backend</a></h4>
+<h4 align="center"><a href="https://github.com/KK301-DEBUG/iGOT-backend"><code>~/projects/igot-backend/</code></a></h4>
 <p>Backend for the Smart India Hackathon iGOT MVP: a competency-gap analysis engine with AI-generated quizzes.</p>
 <p align="center"><img src="https://img.shields.io/badge/Fastify-0D0000?style=flat-square&logo=fastify&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/MongoDB-0D0000?style=flat-square&logo=mongodb&logoColor=FF1E1E" /> <img src="https://img.shields.io/badge/OpenAI_API-0D0000?style=flat-square" /></p>
 </td>
@@ -115,7 +111,7 @@ I'm a student at **IIT Madras** and **BIT Mesra**, currently working as a **Data
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=GITHUB%20ANALYTICS&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
+<img src="./assets/prompt-analytics.svg" width="100%" alt="$ analytics" />
 
 <p align="center">
   <img src="./assets/stats3d.svg" width="100%" alt="GitHub analytics" />
@@ -127,7 +123,7 @@ I'm a student at **IIT Madras** and **BIT Mesra**, currently working as a **Data
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=CONTRIBUTION%20ACTIVITY&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
+<img src="./assets/prompt-activity.svg" width="100%" alt="$ activity" />
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/output/snake3d.svg" width="100%" alt="Contribution arcade" />
@@ -135,7 +131,7 @@ I'm a student at **IIT Madras** and **BIT Mesra**, currently working as a **Data
 
 <p align="center"><img src="./assets/divider.svg" width="100%" /></p>
 
-<p align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0:000000,50:8b0000,100:000000&height=56&text=LET%27S%20CONNECT&fontSize=26&fontColor=ffffff&fontAlignY=58" width="100%" /></p>
+<img src="./assets/prompt-connect.svg" width="100%" alt="$ connect" />
 
 <p align="center">
   I'm open to internships, research collaborations and interesting open-source projects.<br/>
@@ -143,5 +139,5 @@ I'm a student at **IIT Madras** and **BIT Mesra**, currently working as a **Data
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:8b0000,50:3d0000,100:000000&height=130&section=footer" />
+  <img src="./assets/logout.svg" width="100%" alt="logout" />
 </p>
