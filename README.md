@@ -150,13 +150,10 @@ const kk = {
 
 <img src="https://user-images.githubusercontent.com/74038190/212284100-561aa473-3905-4a80-b561-0d28506553ee.gif" width="100%">
 
-### 🐍 Contribution Activity
+### 🎮 Contribution Activity
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/output/github-contribution-grid-snake.svg" />
-  </picture>
+  <img src="https://raw.githubusercontent.com/KK301-DEBUG/KK301-DEBUG/output/snake3d.svg" width="100%" alt="Contribution arcade" />
 </p>
 
 ### 🤝 Let's Connect
