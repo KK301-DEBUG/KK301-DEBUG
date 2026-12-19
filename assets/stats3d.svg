@@ -67,8 +67,8 @@ h1 { font-family: Consolas, 'DejaVu Sans Mono', monospace; font-size: 15px; lett
     </div>
     <div class="panel">
       <div class="ptitle">Top languages</div>
-      <div class="langbar"><div style="flex:95936;background:#ff1e1e"></div><div style="flex:85314;background:#b30000"></div><div style="flex:73188;background:#ff6b6b"></div><div style="flex:14377;background:#7a0000"></div><div style="flex:4457;background:#ffb3b3"></div><div style="flex:362;background:#4a0000"></div></div>
-      <div class="lang"><span class="dot" style="background:#ff1e1e"></span>JavaScript<b>35.1%</b></div><div class="lang"><span class="dot" style="background:#b30000"></span>TypeScript<b>31.2%</b></div><div class="lang"><span class="dot" style="background:#ff6b6b"></span>CSS<b>26.7%</b></div><div class="lang"><span class="dot" style="background:#7a0000"></span>Python<b>5.3%</b></div><div class="lang"><span class="dot" style="background:#ffb3b3"></span>PLpgSQL<b>1.6%</b></div><div class="lang"><span class="dot" style="background:#4a0000"></span>HTML<b>0.1%</b></div>
+      <div class="langbar"><div style="flex:95936;background:#ff1e1e"></div><div style="flex:85200;background:#b30000"></div><div style="flex:73188;background:#ff6b6b"></div><div style="flex:14377;background:#7a0000"></div><div style="flex:4457;background:#ffb3b3"></div><div style="flex:362;background:#4a0000"></div></div>
+      <div class="lang"><span class="dot" style="background:#ff1e1e"></span>JavaScript<b>35.1%</b></div><div class="lang"><span class="dot" style="background:#b30000"></span>TypeScript<b>31.1%</b></div><div class="lang"><span class="dot" style="background:#ff6b6b"></span>CSS<b>26.8%</b></div><div class="lang"><span class="dot" style="background:#7a0000"></span>Python<b>5.3%</b></div><div class="lang"><span class="dot" style="background:#ffb3b3"></span>PLpgSQL<b>1.6%</b></div><div class="lang"><span class="dot" style="background:#4a0000"></span>HTML<b>0.1%</b></div>
     </div>
   </div>
 </div>
