@@ -49,7 +49,7 @@ h1 { font-family: Consolas, 'DejaVu Sans Mono', monospace; font-size: 15px; lett
 <div class="tile" style="--c:#ff0033"><div class="num">21</div><div class="lbl">Pull Requests</div><div class="sub">all time</div></div>
 <div class="tile" style="--c:#ffffff"><div class="num">1</div><div class="lbl">Stars</div><div class="sub">on own repos</div></div>
 <div class="tile" style="--c:#ff8080"><div class="num">5</div><div class="lbl">Repositories</div><div class="sub">owned</div></div>
-<div class="tile" style="--c:#ff2a2a"><div class="num">0</div><div class="lbl">Followers</div><div class="sub">on GitHub</div></div>
+<div class="tile" style="--c:#ff2a2a"><div class="num">1</div><div class="lbl">Followers</div><div class="sub">on GitHub</div></div>
 </div></div>
 <div class="row persp">
   <div class="panel chart">
@@ -61,7 +61,7 @@ h1 { font-family: Consolas, 'DejaVu Sans Mono', monospace; font-size: 15px; lett
     <div class="panel">
       <div class="ptitle">Streak</div>
       <div class="streak">
-        <div><div class="num">1</div><div class="sub">current (days)</div></div>
+        <div><div class="num">0</div><div class="sub">current (days)</div></div>
         <div><div class="num b">7</div><div class="sub">longest (days)</div></div>
       </div>
     </div>
